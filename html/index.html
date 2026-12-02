@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vanta-cityhall</title>
+<link rel="stylesheet" href="vanta.css">
+<link rel="stylesheet" href="cityhall.css">
+</head>
+<body class="v-root">
+    <div class="ch is-hidden" id="ch">
+        <div class="v-panel ch__window v-screen-in">
+            <header class="ch__head">
+                <div class="ch__brand">
+                    <span class="ch__logo" id="logo"></span>
+                    <div><span class="v-eyebrow">Los Santos</span><strong id="hall">City Hall</strong></div>
+                </div>
+                <button type="button" class="ch__close" data-close title="Close"></button>
+            </header>
+            <div class="ch__who">
+                <div><small>Citizen</small><strong id="name"></strong></div>
+                <div><small>Current job</small><strong id="job"></strong></div>
+                <div><small id="moneyLabel">Cash</small><strong class="v-num" id="money"></strong></div>
+            </div>
+            <div class="v-segmented ch__tabs" id="tabs">
+                <button type="button" data-tab="licenses" aria-pressed="true">Identity &amp; licences</button>
+                <button type="button" data-tab="jobs" aria-pressed="false">Job centre</button>
+            </div>
+            <div class="ch__list" id="list"></div>
+            <div class="ch__toast is-hidden" id="toast"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
